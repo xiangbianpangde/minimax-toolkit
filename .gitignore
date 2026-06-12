@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+mm_test.png
